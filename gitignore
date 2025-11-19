@@ -1,0 +1,6 @@
+# Ignore SFT models
+backend/app/ml/sft_model/
+backend/app/ml/classifier/
+backend/app/ml/generator/
+*.safetensors
+*.bin

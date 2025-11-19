@@ -1,0 +1,30 @@
+name: vulnnarrator
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip=24.0
+  - numpy=1.26.4
+  - sqlalchemy=2.0.29
+  - fastapi=0.110.0
+  - uvicorn=0.29.0
+  - httpx=0.27.0
+  - pydantic=2.7.0
+
+  # PyTorch CPU build
+  - pytorch=2.1.2=cpu*
+  - torchvision=0.16.2=cpu*
+  - torchaudio=2.1.2=cpu*
+
+  # Pip packages (HuggingFace + extras)
+  - pip:
+      - transformers==4.40.2
+      - accelerate==0.29.3
+      - safetensors==0.4.3
+      - tokenizers==0.19.1
+      - datasets==2.19.1
+      - tqdm==4.66.2
+      - python-dotenv==1.0.1

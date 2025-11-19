@@ -1,0 +1,26 @@
+# === Core Backend ===
+fastapi==0.110.0
+uvicorn==0.29.0
+pydantic==2.7.0
+python-dotenv==1.0.1
+httpx==0.27.0
+
+# === Database ===
+SQLAlchemy==2.0.29
+
+# === AI / ML Stack (Python 3.10 compatible) ===
+transformers==4.40.2
+accelerate==0.29.3
+safetensors==0.4.3
+tokenizers==0.19.1
+datasets==2.19.1
+
+# === PyTorch CPU build (Windows friendly) ===
+torch==2.1.2+cpu
+torchaudio==2.1.2+cpu
+torchvision==0.16.2+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# === Utils ===
+numpy==1.26.4
+tqdm==4.66.2
